@@ -15,3 +15,6 @@ node_modules/
 
 # ASE
 .ase/
+
+# BMad output artifacts
+_bmad-output/
