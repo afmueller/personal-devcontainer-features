@@ -1,20 +1,5 @@
-# Node.js
-node_modules/
-/pnpm-lock.yaml
-/yarn-lock.yarn
-
-# Environment variables
-.env*
-
-# IDE
-.vscode/
-.idea/
-
-# OPencode
-.opencode/
-
-# ASE
-.ase/
-
-# BMad output artifacts
-_bmad-output/
+_bmad
+_bmad-output
+.agents
+.ase
+.opencode
