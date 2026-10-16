@@ -1,0 +1,57 @@
+{
+    "name": "Opencode and Friends",
+    "id": "opencode-and-friends",
+    "version": "1.0.0",
+    "description": "A personal devcontainer feature that installs and pre-configures Opencode, OpenPortal, and BMAD for AI-augmented development.",
+    "options": {
+        "opencodeVersion": {
+            "type": "string",
+            "proposals": [
+                "1.18.31",
+                "1.18.30",
+                "1.18.29",
+                "1.18.28"
+            ],
+            "default": "1.18.31",
+            "description": "Version of Opencode to install (npm package: opencode-ai)"
+        },
+        "openPortalVersion": {
+            "type": "string",
+            "proposals": [
+                "0.1.32",
+                "0.1.31",
+                "0.1.30"
+            ],
+            "default": "0.1.32",
+            "description": "Version of OpenPortal to install (npm package: openportal)"
+        },
+        "bmadVersion": {
+            "type": "string",
+            "proposals": [
+                "6.12.0",
+                "6.11.0",
+                "6.10.0"
+            ],
+            "default": "6.12.0",
+            "description": "Version of BMAD to install (npm package: bmad-method)"
+        },
+        "installOpencode": {
+            "type": "boolean",
+            "default": true,
+            "description": "Whether to install Opencode"
+        },
+        "installOpenPortal": {
+            "type": "boolean",
+            "default": true,
+            "description": "Whether to install OpenPortal"
+        },
+        "installBMAD": {
+            "type": "boolean",
+            "default": true,
+            "description": "Whether to install BMAD"
+        }
+    },
+    "installsAfter": [
+        "ghcr.io/devcontainers/features/common-utils"
+    ]
+}

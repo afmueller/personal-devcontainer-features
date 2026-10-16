@@ -1,0 +1,51 @@
+---
+name: bmad-framework
+version: "6.12.0"
+framework: "bmm-bmb-cis"
+description: "Pre-configured BMAD framework for AI-augmented development"
+---
+
+# BMAD Framework Configuration
+
+## Core Modules
+- `bmm` - Core business module (analyst, architect, developer, PM, UX designer, tech writer)
+- `bmb` - Builder module (custom agents, workflows, skills)
+- `cis` - Creative Intelligence Suite (brainstorming, design thinking, innovation)
+
+## Installed Agents
+
+### Business Module (bmm)
+- `bmad-agent-analyst` (Mary) - Business Analyst
+- `bmad-agent-architect` (Winston) - System Architect
+- `bmad-agent-dev` (Amelia) - Senior Software Engineer
+- `bmad-agent-pm` (John) - Product Manager
+- `bmad-agent-ux-designer` (Sally) - UX Designer
+- `bmad-agent-tech-writer` (Paige) - Technical Writer
+
+### Builder Module (bmb)
+- Custom agents and workflows can be created via `bmb-create-*` skills
+- Module configuration stored in `skills/` directory
+
+### Creative Intelligence Suite (cis)
+- `bmad-cis-agent-storyteller` (Sophia) - Master Storyteller
+- `bmad-cis-agent-design-thinking-coach` (Maya) - Design Thinking Maestro
+- `bmad-cis-agent-brainstorming-coach` (Carson) - Elite Brainstorming Specialist
+- `bmad-cis-agent-creative-problem-solver` (Dr. Quinn) - Master Problem Solver
+- `bmad-cis-agent-innovation-strategist` (Victor) - Disruptive Innovation Oracle
+- `bmad-cis-agent-presentation-master` (Caravaggio) - Visual Communication Expert
+
+## Workflow Settings
+- Default planning horizon: 2 weeks
+- Review cycle: every 5,000 words
+- Artifact storage: `_bmad-output/`
+- Communication language: English
+
+## Pre-configured Skills
+- bmd-help - Help and guidance skill
+- bmd-prd - PRD creation and validation
+- bmd-spec - Specification kernel creation
+- bmd-qa-generate-e2e-tests - E2E test generation
+
+## Integration
+- OpenCode connection: enabled on port 4000
+- BMAD install command: `npx bmad-method install --modules bmm,bmb,cis --tools opencode --yes`

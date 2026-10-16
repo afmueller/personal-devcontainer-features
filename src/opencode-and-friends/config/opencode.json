@@ -1,0 +1,138 @@
+{
+    "version": "1.0.0",
+    "provider": "opencode-ai",
+    "mode": "stdio",
+    "settings": {
+        "autoApprove": [
+            "read",
+            "list",
+            "grep",
+            "glob",
+            "edit",
+            "terminal",
+            "zsh",
+            "bash",
+            "python",
+            "ruby",
+            "javascript",
+            "typescript",
+            "html",
+            "css",
+            "json",
+            "yaml",
+            "markdown",
+            "delete",
+            "spawnCommand",
+            "writeFile",
+            "appendFile",
+            "replaceInFile",
+            "deleteFile",
+            "mkdir",
+            "put",
+            "putFile",
+            "putStr",
+            "prompt",
+            "compact",
+            "model",
+            "system",
+            "user",
+            "assistant",
+            "tool",
+            "context",
+            "visibility",
+            "justMention",
+            "markdown",
+            "code",
+            "text",
+            "comment",
+            "command",
+            "confirm",
+            "decline",
+            "exit",
+            "help",
+            "ignore",
+            "listen",
+            "noop",
+            "open",
+            "pause",
+            "pipe",
+            "post",
+            "prepend",
+            "put",
+            "putFile",
+            "putStr",
+            "query",
+            "rename",
+            "resolve",
+            "resolveInput",
+            "resolveOutput",
+            "save",
+            "search",
+            "send",
+            "set",
+            "show",
+            "submit",
+            "switch",
+            "take",
+            "toggle",
+            "track",
+            "transfer",
+            "unpipe",
+            "update",
+            "upload",
+            "validate",
+            "watch",
+            "write"
+        ],
+        "confirmExact": false,
+        "defaultEditMode": "append",
+        "editor": "vscode",
+        "model": "auto",
+        "temperature": 0.2,
+        "maxTokens": 4096,
+        "streaming": true,
+        "logging": {
+            "level": "info",
+            "path": "/tmp/opencode-logs",
+            "serialize": false
+        },
+        "permissions": {
+            "default": "edit",
+            "confirmSensitive": true,
+            "confirmSystem": true
+        },
+        "context": {
+            "maxLines": 10000,
+            "maxTokens": 8000,
+            "includeImports": true,
+            "includeDefs": true
+        },
+        "appearance": {
+            "theme": "default",
+            "lineNumbers": true,
+            "wordWrap": true
+        }
+    },
+    "hooks": {
+        "on_start": [
+            {
+                "type": "runCommand",
+                "command": "echo 'Opencode started - ready for AI-augmented development'"
+            }
+        ],
+        "on_exit": [
+            {
+                "type": "runCommand",
+                "command": "echo 'Opencode session ended'"
+            }
+        ]
+    },
+    "integrations": {
+        "openportal": {
+            "enabled": true,
+            "host": "localhost",
+            "port": 4000,
+            "autoConnect": true
+        }
+    }
+}

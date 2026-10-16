@@ -1,0 +1,35 @@
+openportal:
+  version: "0.1.32"
+  type: "web-ui-wrapper"
+  description: "Community web UI wrapper for OpenCode sessions - mobile-first interface for managing AI-augmented development"
+  server:
+    host: "localhost"
+    port: 4000
+    protocol: "http"
+  client:
+    autoConnect: true
+    reconnectInterval: 30000
+    debugMode: false
+  integration:
+    opencode:
+      enabled: true
+      port: 4000
+      autoStart: true
+    bmad:
+      enabled: true
+      autoConnect: false
+  features:
+    sessionManagement: true
+    taskTracking: true
+    artifactStorage: true
+    uiTheme: "default"
+    responsiveLayout: true
+  security:
+    apiKeyRequired: false
+    trustedOrigins:
+      - "localhost"
+      - "127.0.0.1"
+  logging:
+    level: "info"
+    output: "stdout"
+    rotation: "daily"
